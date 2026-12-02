@@ -1,2 +1,2 @@
-# Rayhan-Adtya-Ramadhan
+# Rayhan-Aditya-Ramadhan
 Tugas PTI Aplikasi 
